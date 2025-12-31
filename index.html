@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-image: url("BACK.png");
+            background-size: cover;        /* full screen */
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;       /* center horizontally */
+            align-items: flex-end;         /* push content to bottom */
+            padding-bottom: 40px;          /* space from bottom */
+        }
+
+        button {
+            background-color: #4d61bb;
+            border: none;
+            color: white;
+            padding: 18px 28px;
+            border-radius: 10px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #ba57e0;
+            box-shadow: 8px 8px rgba(180, 70, 70, 0.8);
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-style: italic;
+            transform: scale(1.05);
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 600px) {
+            body {
+                padding-bottom: 25px;
+            }
+
+            button {
+                font-size: 16px;
+                padding: 15px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<button onclick="goNext()">Go to Next Page</button>
+
+<script>
+function goNext() {
+    const audio = new Audio("song.mp3");
+    audio.play();
+
+    setTimeout(() => {
+        window.location.href = "TEST1-2.html";
+    }, 500);
+}
+</script>
+
+</body>
+</html>
